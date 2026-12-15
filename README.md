@@ -3,6 +3,30 @@
 A model-counting (#SAT) solver package combining two complementary engines
 behind a selection layer.
 
+## Paper
+
+COCOA is the solver accompanying the IJCAI 2026 paper:
+
+> Konstantin Kutzkov.
+> [**Complementary Branching for #SAT: Bounded-Degree Bounds and Faster #3-SAT**](https://ijcai.org/proceedings/2026/254).
+> In *Proceedings of the Thirty-Fifth International Joint Conference on
+> Artificial Intelligence (IJCAI 2026)*, Main Track, pages 2282–2290, 2026.
+> DOI: [10.24963/ijcai.2026/254](https://doi.org/10.24963/ijcai.2026/254)
+
+If you use COCOA in your work, please cite:
+
+```bibtex
+@inproceedings{kutzkov2026complementary,
+  title     = {Complementary Branching for {\#SAT}: Bounded-Degree Bounds and Faster {\#3-SAT}},
+  author    = {Kutzkov, Konstantin},
+  booktitle = {Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence, {IJCAI-26}},
+  pages     = {2282--2290},
+  year      = {2026},
+  doi       = {10.24963/ijcai.2026/254},
+  url       = {https://doi.org/10.24963/ijcai.2026/254}
+}
+```
+
 ## Components
 
 - **`cocoa/`** — the full-counting engine: separator branching (METIS) +
